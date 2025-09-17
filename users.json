@@ -1,0 +1,41 @@
+[
+  {
+    "name": "him",
+    "username": "him",
+    "password": "him",
+    "profilePicture": "91aadc99-cd80-40e1-8f48-9fd8e9cb03c8_Acer_Wallpaper_05_3840x2400.jpg",
+    "id": "08f0b385-5a83-4068-8424-d26274bfa939"
+  },
+  {
+    "name": "gopal",
+    "username": "gopal",
+    "password": "gopal",
+    "profilePicture": "ee446983-b975-422a-a49c-ba18559a49d3_6GNetwork.png",
+    "role": "seller",
+    "id": "e506b58a-16ba-4db3-9bb4-88009b52edty"
+  },
+  {
+    "name": "hncy",
+    "username": "hncy",
+    "password": "hncy",
+    "profilePicture": "b3e35593-70c2-45aa-aa5d-b10b265a8ded_6GNetwork.png",
+    "role": "consumer",
+    "id": "3460b18e-cf10-4a0a-8ae5-26164f7d5475"
+  },
+  {
+    "name": "rahul",
+    "username": "rahul",
+    "password": "rahul",
+    "profilePicture": "77a95e26-1180-4a8f-99c2-bf8aba8573fa_6G netwoek22.png",
+    "role": "consumer",
+    "id": "08f7073d-a739-4d0c-8310-3db891eae76b"
+  },
+  {
+    "name": "pankaj",
+    "username": "pankaj",
+    "password": "pankaj",
+    "profilePicture": "9c577e16-a04a-4863-86d1-2c141f333b60_6GNetwork.png",
+    "role": "consumer",
+    "id": "c3681e59-37b9-4e29-b6e1-ccda15b27b03"
+  }
+]
